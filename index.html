@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário de Personalidade</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Formulário de Personalidade</h1>
+        <form id="formPersonalidade">
+            
+            <!-- Exemplo de pergunta -->
+            <div class="pergunta">
+                <label>1. Gosto de estar em grandes grupos ou eventos sociais:</label>
+                <select name="q1" required>
+                    <option value="">Selecione</option>
+                    <option value="1">1 – Discordo totalmente</option>
+                    <option value="2">2 – Discordo</option>
+                    <option value="3">3 – Neutro</option>
+                    <option value="4">4 – Concordo</option>
+                    <option value="5">5 – Concordo totalmente</option>
+                </select>
+            </div>
+
+            <!-- Aqui você adiciona todas as outras perguntas da mesma forma -->
+
+            <button type="submit">Enviar</button>
+        </form>
+
+        <div id="resultado" style="display:none;">
+            <h2>Resultados</h2>
+            <p id="resumo"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
